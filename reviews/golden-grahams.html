@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Grahams Review — Extreme Cereal</title>
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .post-meta {
+    font-family: Impact, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #6644aa;
+    margin-bottom: 20px;
+  }
+
+  .post-title {
+    font-family: Impact, sans-serif;
+    font-size: 36px;
+    color: #ff00cc;
+    text-shadow: 0 0 16px #ff00cc, 3px 3px 0 #4400aa;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+
+  .review-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .review-header-img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .post-body {
+    font-size: 14px;
+    color: #c0b0e0;
+    line-height: 1.9;
+    max-width: 680px;
+  }
+
+  .post-body p {
+    margin-bottom: 18px;
+  }
+
+  .post-body p:first-child {
+    font-size: 16px;
+    color: #e0d0ff;
+    font-style: italic;
+  }
+
+  .post-highlight {
+    border-left: 3px solid #ff00cc;
+    padding: 12px 18px;
+    margin: 24px 0;
+    background: rgba(255, 0, 204, 0.05);
+    font-family: Impact, sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #ff00cc;
+    text-shadow: 0 0 8px rgba(255, 0, 204, 0.4);
+    line-height: 1.6;
+  }
+
+  .scores-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 24px 0;
+  }
+
+  .score-card {
+    background: rgba(15, 0, 40, 0.9);
+    border: 1px solid #8b00ff;
+    padding: 14px 12px;
+    text-align: center;
+  }
+
+  .score-name {
+    font-family: Impact, sans-serif;
+    font-size: 18px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .score-number {
+    font-family: Impact, sans-serif;
+    font-size: 38px;
+    color: #ff00cc;
+    text-shadow: 0 0 14px #ff00cc;
+    line-height: 1;
+  }
+
+  .score-number span {
+    font-size: 18px;
+    color: #4d2299;
+  }
+
+  .score-note {
+    font-size: 11px;
+    color: #9070b0;
+    font-style: italic;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  .final-thoughts {
+    border: 1px solid #8b00ff;
+    background: rgba(15, 0, 40, 0.9);
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
+
+  .final-thoughts-label {
+    font-family: Impact, sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #00ffff;
+    text-shadow: 0 0 8px #00ffff;
+    margin-bottom: 10px;
+  }
+
+  .final-thoughts ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .final-thoughts ul li {
+    font-family: Impact, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #c0b0e0;
+    padding: 3px 0;
+  }
+
+  .final-thoughts ul li::before {
+    content: "★ ";
+    color: #ff00cc;
+    text-shadow: 0 0 6px #ff00cc;
+  }
+
+  .back-link {
+    display: inline-block;
+    font-family: Impact, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #00ffff;
+    text-decoration: none;
+    text-shadow: 0 0 8px #00ffff;
+    margin-bottom: 16px;
+  }
+
+  .back-link:hover { color: #ff00cc; text-shadow: 0 0 8px #ff00cc; }
+
+  .post-footer-rule {
+    border: none;
+    border-top: 1px solid #2d0060;
+    margin: 32px 0 20px;
+  }
+
+  @media (max-width: 900px) {
+    .scores-grid { grid-template-columns: 1fr; }
+    .review-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  }
+</style>
+</head>
+<body class="review-page">
+
+<div class="page-wrap">
+
+  <!-- LOGO -->
+  <div class="window logo-window">
+    <div class="window-content">
+      <img src="../images/extreme-cereal-background.png" alt="Extreme Cereal" style="max-width:100%; display:block; margin:0 auto;">
+      <div class="logo-sub">★ THE MOST EXTREME CEREAL SITE IN THE KNOWN UNIVERSE ★</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div class="nav-bar">
+    <a href="../index.html">🏠 HOME</a>
+    <a href="../about.html">👥 ABOUT US</a>
+    <a href="../reviews.html" class="active">📋 CEREAL REVIEWS</a>
+    <a href="../blog.html">📝 BLOG</a>
+    <a href="../arcade.html">🕹️ ARCADE</a>
+  </div>
+
+  <!-- REVIEW -->
+  <div class="window" style="margin-top:8px;">
+    <div class="title-bar">📋 CEREAL REVIEW — WEEKLY DROP #15</div>
+    <div class="window-content" style="padding: 24px 28px;">
+
+      <a class="back-link" href="../reviews.html">← BACK TO REVIEWS</a>
+
+      <div class="review-header">
+        <img class="review-header-img" src="../images/goldengrahamsreview.png" alt="Golden Grahams" width="240" height="240">
+        <div>
+          <div class="post-meta">NOVEMBER 26, 2026 &nbsp;·&nbsp; WEEKLY DROP #15</div>
+          <div class="post-title">Golden Grahams: One Box, Three Completely Different Experiences With Graham.</div>
+        </div>
+      </div>
+
+      <div class="scores-grid">
+        <div class="score-card">
+          <span class="score-name">DANIELLE</span>
+          <div class="score-number">14 <span>/ 20</span></div>
+          <p class="score-note">Crunchy, grahamy, good — but prefers it dry. Removing one of the two ingredients required to serve cereal actually improved the product.</p>
+        </div>
+        <div class="score-card">
+          <span class="score-name">ANG</span>
+          <div class="score-number">27 <span>/ 30</span></div>
+          <p class="score-note">They're golden. They're grahams. Already finished one box and acquired a second. Whether this is for breakfast purposes remains unclear.</p>
+        </div>
+        <div class="score-card">
+          <span class="score-name">EMILY</span>
+          <div class="score-number">4 <span>/ 10</span></div>
+          <p class="score-note">"The flavor is too much. The flavor is too much. You know it, I know it, we all know it." One vote. Unanimously declared.</p>
+        </div>
+      </div>
+
+      <div class="post-body">
+
+        <p>Golden Grahams has somehow managed to create a disagreement over the appropriate concentration of graham. Danielle thinks there could be more happening. Emily thinks there is already an unacceptable amount happening. Ang has exhausted her initial supply and returned to the grocery store to obtain more. Given that all three reviewers were eating the same cereal, we can only assume that the human body processes graham in wildly different ways, a subject that has received surprisingly little attention from the medical community.</p>
+
+        <p>Danielle awards Golden Grahams a 14 out of 20, describing it as crunchy, grahamy, and good, although somewhat reminiscent of a less exciting Cinnamon Toast Crunch. In her assessment, Golden Grahams wanted to be Cinnamon Toast Crunch but couldn't commit to rolling around in cinnamon sugar. Imagine getting dressed for a night out, putting on your shoes, making it all the way to the front door, and deciding you'd rather stay home. That is where Danielle believes Golden Grahams stopped during its development. She does, however, prefer it dry, which means removing one of the two ingredients required to serve cereal actually improved the product.</p>
+
+        <p>Ang gives Golden Grahams a 27 out of 30 and appreciates that the contents of the box correspond directly with the words printed on it. They're golden. They're grahams. At no point during consumption did she feel the need to seek clarification from the manufacturer. Beyond this remarkable achievement in product naming, the cereal offers a substantial crunch, holds up well in milk, and makes an excellent dry snack. Ang's appreciation extended beyond the review itself when she finished an entire box and immediately acquired another. We have not established whether the second box was purchased for breakfast purposes or whether Golden Grahams has simply become a household consumable that now requires regular replenishment, like toilet paper or dishwasher detergent.</p>
+
+        <div class="post-highlight">We have not established whether the second box was purchased for breakfast purposes or whether Golden Grahams has simply become a household consumable that now requires regular replenishment, like toilet paper or dishwasher detergent.</div>
+
+        <p>Emily's 4 out of 10 comes with a significantly more complicated assessment. She describes Golden Grahams as deceptive. A catfish. Apparently, the first bowl is enjoyable enough to convince you that you like Golden Grahams, but by the time you've finished it, you've received your lifetime allocation of graham flavor. The remaining eleven or so servings in the box are now essentially a personal problem. Emily's objection is not that the flavor is bad. It's that the flavor continues to be the flavor, with the same enthusiasm, long after she has received sufficient information about what a graham tastes like.</p>
+
+        <p>Emily concluded her review with an unusually confident declaration: "The flavor is too much. The flavor is too much. You know it, I know it, we all know it." Unfortunately, this statement was issued while one-third of the reviewing body was actively restocking the product. Another third was recommending additional seasoning. Emily has claimed unanimous agreement on a matter for which she possesses precisely one vote. Nevertheless, the conviction with which she delivered the statement makes us briefly question whether Ang's second box was purchased under circumstances we don't fully understand.</p>
+
+        <div class="post-highlight">Emily has claimed unanimous agreement on a matter for which she possesses precisely one vote.</div>
+
+        <p>What we're dealing with here may be a fundamental difference in individual graham thresholds. Danielle can consume graham but requires supplementary entertainment. Ang appears capable of processing graham at commercial quantities without experiencing adverse effects. Emily reaches maximum graham saturation after a single serving and apparently has no mechanism for resetting her tolerance. We would be interested in administering a second bowl to Emily after a six-month abstinence period to determine whether the initial enjoyment returns or whether the condition is permanent. Participation in the study would be voluntary, although securing her cooperation may require concealing the nature of the research.</p>
+
+        <p>The most impressive thing about Golden Grahams is that General Mills could attempt to improve it based on our feedback and somehow make it worse for everyone. Adding cinnamon would satisfy Danielle but potentially overwhelm Emily before she even opened the bag. Reducing the flavor would accommodate Emily but compromise the very thing Ang appreciates about the product. Leaving it alone would preserve two paying customers, one of whom is already purchasing at a sufficiently high rate to offset the loss of the third. From a purely economic standpoint, we suspect General Mills is going to leave Emily to manage her own graham intolerance.</p>
+
+        <p>Final verdict: Golden Grahams is best enjoyed after establishing your personal graham tolerance, preferably before committing to the family-size box.</p>
+
+        <div class="final-thoughts">
+          <div class="final-thoughts-label">FINAL THOUGHTS</div>
+          <ul>
+            <li>individual graham thresholds vary dramatically and without warning</li>
+            <li>danielle got dressed for a night out and stayed home</li>
+            <li>ang is on her second box; motive unconfirmed</li>
+            <li>emily reached peak graham after one bowl; condition may be permanent</li>
+            <li>general mills will not be adjusting the formula</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="post-footer-rule">
+      <div style="font-size:11px; color:#4d2299; font-family: Impact, sans-serif; letter-spacing:1px;">EXTREME CEREAL &nbsp;·&nbsp; EST. 2026 &nbsp;·&nbsp; ALL OPINIONS ARE CORRECT</div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer-bar">
+    <p style="color:#ff00cc; text-shadow:0 0 10px #ff00cc; font-family:Impact,sans-serif; font-size:18px; letter-spacing:4px;">★ EXTREMECEREAL.COM ★</p>
+    <p style="margin-top:10px; color:#3d2266;">© EXTREMECEREAL.COM :: All Rights Reserved</p>
+    <div style="margin-top:12px; font-size:24px;">⚡🥣⚡🥣⚡🥣⚡🥣⚡</div>
+  </div>
+
+</div>
+
+</body>
+</html>
