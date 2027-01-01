@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corn Pops Review — Extreme Cereal</title>
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .post-meta {
+    font-family: Impact, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #6644aa;
+    margin-bottom: 20px;
+  }
+
+  .post-title {
+    font-family: Impact, sans-serif;
+    font-size: 36px;
+    color: #ff00cc;
+    text-shadow: 0 0 16px #ff00cc, 3px 3px 0 #4400aa;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+
+  .review-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .review-header-img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .post-body {
+    font-size: 14px;
+    color: #c0b0e0;
+    line-height: 1.9;
+    max-width: 680px;
+  }
+
+  .post-body p {
+    margin-bottom: 18px;
+  }
+
+  .post-body p:first-child {
+    font-size: 16px;
+    color: #e0d0ff;
+    font-style: italic;
+  }
+
+  .post-highlight {
+    border-left: 3px solid #ff00cc;
+    padding: 12px 18px;
+    margin: 24px 0;
+    background: rgba(255, 0, 204, 0.05);
+    font-family: Impact, sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #ff00cc;
+    text-shadow: 0 0 8px rgba(255, 0, 204, 0.4);
+    line-height: 1.6;
+  }
+
+  .scores-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 24px 0;
+  }
+
+  .score-card {
+    background: rgba(15, 0, 40, 0.9);
+    border: 1px solid #8b00ff;
+    padding: 14px 12px;
+    text-align: center;
+  }
+
+  .score-name {
+    font-family: Impact, sans-serif;
+    font-size: 18px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .score-number {
+    font-family: Impact, sans-serif;
+    font-size: 38px;
+    color: #ff00cc;
+    text-shadow: 0 0 14px #ff00cc;
+    line-height: 1;
+  }
+
+  .score-number span {
+    font-size: 18px;
+    color: #4d2299;
+  }
+
+  .score-note {
+    font-size: 11px;
+    color: #9070b0;
+    font-style: italic;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  .final-thoughts {
+    border: 1px solid #8b00ff;
+    background: rgba(15, 0, 40, 0.9);
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
+
+  .final-thoughts-label {
+    font-family: Impact, sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #00ffff;
+    text-shadow: 0 0 8px #00ffff;
+    margin-bottom: 10px;
+  }
+
+  .final-thoughts ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .final-thoughts ul li {
+    font-family: Impact, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #c0b0e0;
+    padding: 3px 0;
+  }
+
+  .final-thoughts ul li::before {
+    content: "★ ";
+    color: #ff00cc;
+    text-shadow: 0 0 6px #ff00cc;
+  }
+
+  .back-link {
+    display: inline-block;
+    font-family: Impact, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #00ffff;
+    text-decoration: none;
+    text-shadow: 0 0 8px #00ffff;
+    margin-bottom: 16px;
+  }
+
+  .back-link:hover { color: #ff00cc; text-shadow: 0 0 8px #ff00cc; }
+
+  .post-footer-rule {
+    border: none;
+    border-top: 1px solid #2d0060;
+    margin: 32px 0 20px;
+  }
+
+  @media (max-width: 900px) {
+    .scores-grid { grid-template-columns: 1fr; }
+    .review-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  }
+</style>
+</head>
+<body class="review-page">
+
+<div class="page-wrap">
+
+  <!-- LOGO -->
+  <div class="window logo-window">
+    <div class="window-content">
+      <img src="../images/extreme-cereal-background.png" alt="Extreme Cereal" style="max-width:100%; display:block; margin:0 auto;">
+      <div class="logo-sub">★ THE MOST EXTREME CEREAL SITE IN THE KNOWN UNIVERSE ★</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div class="nav-bar">
+    <a href="../index.html">🏠 HOME</a>
+    <a href="../about.html">👥 ABOUT US</a>
+    <a href="../reviews.html" class="active">📋 CEREAL REVIEWS</a>
+    <a href="../blog.html">📝 BLOG</a>
+    <a href="../arcade.html">🕹️ ARCADE</a>
+  </div>
+
+  <!-- REVIEW -->
+  <div class="window" style="margin-top:8px;">
+    <div class="title-bar">📋 CEREAL REVIEW — WEEKLY DROP #16</div>
+    <div class="window-content" style="padding: 24px 28px;">
+
+      <a class="back-link" href="../reviews.html">← BACK TO REVIEWS</a>
+
+      <div class="review-header">
+        <img class="review-header-img" src="../images/corn_pops_review.PNG" alt="Corn Pops" width="240" height="240">
+        <div>
+          <div class="post-meta">DECEMBER 31, 2026 &nbsp;·&nbsp; WEEKLY DROP #16</div>
+          <div class="post-title">Corn Pops Are a Nutritional Ponzi Scheme</div>
+        </div>
+      </div>
+
+      <div class="scores-grid">
+        <div class="score-card">
+          <span class="score-name">DANIELLE</span>
+          <div class="score-number">9 <span>/ 10</span></div>
+          <p class="score-note">Light, just sweet enough, and the absolute lack of nutritional value is detectable on the palate. She deducted one point in case a vitamin accidentally got in.</p>
+        </div>
+        <div class="score-card">
+          <span class="score-name">ANG</span>
+          <div class="score-number">7 <span>/ 10</span></div>
+          <p class="score-note">Enjoyed the flavor. Has concerns about the name. Would not leave them alone in her house. Currently holding the product without bail pending a freshness investigation.</p>
+        </div>
+        <div class="score-card">
+          <span class="score-name">EMILY</span>
+          <div class="score-number">8 <span>/ 10</span></div>
+          <p class="score-note">Conducted a full nutritional investigation, uncovered a major sugar scandal, and immediately used the findings as a reason to keep eating them.</p>
+        </div>
+      </div>
+
+      <div class="post-body">
+
+        <p>Corn Pops are what happens when a cereal manufacturer realizes that the American public will associate anything yellow with agriculture. There is no visible frosting, no marshmallow, no cartoon animal visibly suffering from a sugar-induced episode. Just a bag of irregular yellow objects operating under the protection of the word "corn." They look like something you would find floating in a municipal water treatment facility, yet there is an inexplicable urge to eat 300 of them. Even the slogan, "Gotta Have My Pops," sounds less like a marketing campaign and more like something a concerned family member would bring up during an intervention. Nobody has ever explained why we gotta have them. We are simply expected to accept the dependency and proceed to checkout.</p>
+
+        <p>Danielle gives them a 9 out of 10, describing them as light, just sweet enough, and allowing you to taste the absolute lack of nutritional value. We would like to emphasize that this last observation was made in support of the product. Danielle has apparently developed a palate sophisticated enough to detect the absence of vitamins and minerals and finds the experience delightful. A sommelier might identify notes of blackberry, oak, and tobacco. Danielle is picking up traces of absolutely nothing. Not a single nutrient interfering with her enjoyment. She deducted one point, presumably because somewhere in the manufacturing process a vitamin may have accidentally gotten in. There is also something remarkable about describing a food as "light" when what you are really experiencing is the sensation of consuming a large volume of material without providing your body with any meaningful information. Her digestive system is receiving a package with nothing inside.</p>
+
+        <div class="post-highlight">A sommelier might identify notes of blackberry, oak, and tobacco. Danielle is picking up traces of absolutely nothing. Not a single nutrient interfering with her enjoyment.</div>
+
+        <p>Ang gives them a 7 out of 10 but has an unresolved personal issue with the name. Corn Pops. Say it several times in a quiet room and see how comfortable you feel. It sounds like the nickname of a man who has been permanently banned from the county fair. There is no logical explanation for why the name is so bothersome, but Ang refuses to dismiss the possibility that her instincts are correct. Equally concerning is the texture, which manages to communicate that the bag has been open since the Clinton administration despite having been purchased recently. There is something psychologically damaging about opening a brand-new package and immediately wondering who left it open. It is an exceptionally confusing eating experience because the pieces are not necessarily stale, but they seem to have been manufactured with the memory of being stale. Ang enjoyed the flavor but spent a significant portion of the experience mentally investigating a freshness violation that may not have occurred. The product is innocent until proven guilty, but she would like it held without bail.</p>
+
+        <div class="post-highlight">The pieces are not necessarily stale, but they seem to have been manufactured with the memory of being stale.</div>
+
+        <p>Emily gives them an 8 out of 10 and experienced a brief but beautiful period during which she believed she was making a healthier breakfast choice. She subsequently Googled the nutritional information and discovered, according to her research, that Corn Pops contained more sugar than Froot Loops, Lucky Charms, and Cocoa Puffs. Imagine being out-sugared by a product that looks like something you feed ducks at a retirement community. Lucky Charms is literally selling dehydrated candy alongside its breakfast offering, and Corn Pops are over here dressed like a federally subsidized crop. At least the other three have the decency to look irresponsible. Nobody sees a purple loop and thinks they're getting their life together.</p>
+
+        <p>Most impressive was Emily's response to uncovering this information. Rather than reconsidering her dietary choices, she essentially said, "Well, that explains why they're so good." She conducted an investigation, uncovered the scandal, and immediately joined the organization responsible. The entire purpose of the research was seemingly to determine whether she should feel good about eating them. When the results came back unfavorable, she simply changed the criteria for feeling good.</p>
+
+        <p>We should also acknowledge the deeply suspicious physical appearance of Corn Pops. No two pieces seem to have been manufactured with the same specifications. Some are round, some are flattened, and others look like individual organs from an animal that has yet to be discovered. There is no discernible quality control standard beyond being yellow and fitting through the opening of the box. Somewhere there is an employee responsible for determining what constitutes an acceptable Pop, and based on the contents of the average bag, that person enjoys an extraordinary amount of professional autonomy.</p>
+
+        <p>Collectively, we have rewarded a product for having no discernible nutritional contribution, accused it of being stale without sufficient evidence, and uncovered a sugar situation that only increased its appeal. Had this been a congressional hearing, Corn Pops would have left with additional federal funding and all three of us would be under investigation for accepting gifts.</p>
+
+        <p>Final verdict: Corn Pops received a combined 24 out of 30 from three women who independently identified reasons not to eat them. There will be no lifestyle changes, no further investigation, and no meaningful consequences for anyone involved. Gotta have my Pops, apparently.</p>
+
+        <div class="final-thoughts">
+          <div class="final-thoughts-label">FINAL THOUGHTS</div>
+          <ul>
+            <li>slogan sounds like intervention language; nobody has questioned this</li>
+            <li>danielle can taste the absence of vitamins and considers it a feature</li>
+            <li>ang is holding the product without bail pending freshness investigation</li>
+            <li>emily uncovered a sugar scandal and used it as a recommendation</li>
+            <li>no two pops were made with the same specifications; someone approved this</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="post-footer-rule">
+      <div style="font-size:11px; color:#4d2299; font-family: Impact, sans-serif; letter-spacing:1px;">EXTREME CEREAL &nbsp;·&nbsp; EST. 2026 &nbsp;·&nbsp; ALL OPINIONS ARE CORRECT</div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer-bar">
+    <p style="color:#ff00cc; text-shadow:0 0 10px #ff00cc; font-family:Impact,sans-serif; font-size:18px; letter-spacing:4px;">★ EXTREMECEREAL.COM ★</p>
+    <p style="margin-top:10px; color:#3d2266;">© EXTREMECEREAL.COM :: All Rights Reserved</p>
+    <div style="margin-top:12px; font-size:24px;">⚡🥣⚡🥣⚡🥣⚡🥣⚡</div>
+  </div>
+
+</div>
+
+</body>
+</html>
